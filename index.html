@@ -9,66 +9,63 @@
     <title>FloraDesk</title>
 </head>
 
-<body class="bg-gray-100 p-1 ">
-    <header class="relative bg-white flex justify-between ">
-        <img src="./images/logo-transparent.svg" alt="logo FloraDesk" class="w-[40%]">
-        <img src="./images/hamburger.png" alt="hamburger meunu" id="hum" class="w-[10%] ">
-        <nav class="absolute flex hidden flex-col text-center  w-[100%] bg-white font-[500] text-2xl
+<body class="bg-gray-100 py-1  lg:text-base">
+    <header class="relative sm:px-2 bg-white flex justify-between sm:py-5 lg:p-1 sm:text-2xl ">
+        <img src="./images/logo-transparent.svg" alt="logo FloraDesk" class="sm:h-[5vh] sm:w-auto w-[40%] lg:h-[10vh]">
+        <img src="./images/hamburger.png" alt="hamburger meunu" id="hum" class="sm:h-[5vh] sm:w-auto w-[10%] sm:ml-[50%] lg:hidden">
+        <nav class="absolute flex hidden lg:block lg:relative lg:border-0 lg:text-center flex-col text-center  w-[100%] bg-white font-[500] text-2xl
         rounded-md border-gray-300 border-2 gap-5 py-2 text-start">
-            <p class="place-self-end mr-3">X</p>
-            <a class="hover:bg-green-100 px-1 text-lg hover:border-1 mx-4 rounded-md" href="#bord">Tableau de bord</a>
-            <a class="hover:bg-green-100 px-1 text-lg hover:border-1 mx-4 rounded-md" href="#recherche">Inventaire</a>
-            <a class="hover:bg-green-100 px-1 text-lg hover:border-1 mx-4 rounded-md" href="#ville">Météo</a>
+            <p class="place-self-end mr-3 lg:hidden">X</p>
+            <a class="hover:bg-green-100 px-1 lg:hover:text-2xl text-lg hover:border-1 mx-4 rounded-md" href="#bord">Tableau de bord</a>
+            <a class="hover:bg-green-100 px-1 lg:hover:text-2xl text-lg hover:border-1 mx-4 rounded-md" href="#recherche">Inventaire</a>
+            <a class="hover:bg-green-100 px-1 lg:hover:text-2xl text-lg hover:border-1 mx-4 rounded-md" href="#ville">Météo</a>
         </nav>
-        <button class="bg-green-700 text-white px-3 rounded-md font-black">
+        <button class="sm:h-[5vh] sm:w-[25vh] m-auto  bg-green-700 text-white px-3 rounded-md font-black ">
             +Ajouter
         </button>
     </header>
-    <main class="p-1 text-xl">
-        <section class="flex flex-col gap-2">
+    <main class="p-1 text-xl sm:px-6 sm:text-2xl sm:grid sm:grid-cols-6 lg:grid-rows-2 sm:gap-4 lg:text-base">
+        <section class="sm:order-1 lg:row-span-2 flex flex-col gap-2 sm:flex-row sm:flex-wrap sm:py-6 sm:justify-evenly sm:col-span-6 lg:order-0">
             <!-- tabl bord -->
-            <h1 id="bord" class="text-3xl font-[700]">Tableau de bord</h1>
-            <p class="text-sm">Inventaire de la pépinière en temps réel</p>
+            <h1 id="bord" class="text-3xl font-[700] sm:w-full sm:text-5xl">Tableau de bord</h1>
+            <p class="text-sm sm:w-full sm:text-3xl">Inventaire de la pépinière en temps réel</p>
 
-            <div class="flex justify-between bg-white rounded-md border-1 border-gray-300 p-2">
+            <div class="flex justify-between bg-white rounded-md border-1 border-gray-300 p-2 sm:flex-col sm:px-6 sm:rounded-2xl lg:w-[30%]">
                 <h2>Références en stock</h2>
                 <p class="text-3xl font-[700]">6</p>
             </div>
 
-            <div class="flex justify-between bg-white rounded-md border-1 border-gray-300 p-2">
+            <div class="flex justify-between bg-white rounded-md border-1 border-gray-300 p-2 sm:flex-col sm:px-6 sm:rounded-2xl lg:w-[30%]">
                 <h2>Quantité totale d'unités</h2>
                 <p class="text-3xl font-[700]">65</p>
             </div>
 
-            <div class="flex justify-between bg-white rounded-md border-1 border-gray-300 p-2">
+            <div class="flex justify-between bg-white rounded-md border-1 border-gray-300 p-2 sm:flex-col sm:px-6 sm:rounded-2xl lg:w-[30%]">
                 <h2>Valeur de l'inventaire</h2>
-                <p class="text-3xl font-[700]">5355</p>
+                <p class="text-3xl font-[700]">5355 DH</p>
             </div>
         </section>
-        <section class="bg-white p-3 my-2 rounded-md border-1 border-gray-300 flex flex-col gap-1 ">
+        <section class="sm:order-1 box-border lg:col-span-2 lg:row-span-1 sm:col-span-3 sm:text-3xl  sm:h-max bg-white p-3 my-2 rounded-md border-1 border-gray-300 flex flex-col gap-1 ">
             <!-- meteo -->
             <h1 class="font-[500]">Météo de la ferme</h1>
             <label for="ville">Ville</label>
-            <select name="ville" id="ville" class="border-1 border-gray-300 p-1 rounded-md">
-                <option value="agadir">Agadir</option>
-                <option value="safi">Safi</option>
-                <option value="rabat">Rabat</option>
-            </select>
+            <input name="ville" id="ville" placeholder="Agadir" class="border-1 border-gray-300 p-1 rounded-md">
+
             <p class="font-[500] text-6xl">24 °C</p>
-            <p class="text-base">Vent 14 km/h · Précipitations 0 mm</p>
-            <p class="bg-green-100 border-1 border-gray-300 p-2 rounded-md text-lg">Temps sec : pensez à arroser les
+            <p class="text-base sm:text-2xl">Vent 14 km/h · Précipitations 0 mm</p>
+            <p class="bg-green-100 border-1 sm:text-2xl border-gray-300 p-2 rounded-md text-lg">Temps sec : pensez à arroser les
                 plantes en extérieur.</p>
         </section>
-        <section class="">
+        <section class="sm:order-2 sm:col-span-6 lg:col-span-4 sm:text-3xl lg:order-0 row-span-2">
             <!-- inventair -->
             <h1 class="font-[500]">Inventaire</h1>
-            <div class="flex flex-col p-1">
-                <label for="recherche" class="">Recherche</label>
-                <input class="border-1 border-gray-300 p-1 rounded-md bg-white mb-3" type="text" id="recherche"
+            <div class="flex flex-col p-1 sm:grid sm:grid-cols-4 sm:gap-2">
+                <label for="recherche" class="sm:col-span-4 lg:col-span-2">Recherche</label>
+                <input class="sm:col-span-4 lg:col-span-2 lg:order-1 border-1 border-gray-300 p-1 rounded-md bg-white mb-3" type="text" id="recherche"
                     name="recherche" placeholder="nom commun ou scientifique ">
 
-                <label for="categorie">Categorie</label>
-                <select id="categorie" name="categorie" class="border-1 border-gray-300 p-1 rounded-md bg-white mb-3">
+                <label for="categorie" class="sm:col-span-2 lg:col-span-1">Categorie</label>
+                <select id="categorie" name="categorie" class="sm:col-span-2 lg:col-span-1 order-1 border-1 border-gray-300 p-1 rounded-md bg-white mb-3">
                     <option value="Aromatique">Aromatique</option>
                     <option value="Plante d'intérieur">Plante d'intérieur</option>
                     <option value="Arbre fruitier">Arbre fruitier</option>
@@ -77,8 +74,8 @@
                     <option value="Plante ornementale">Plante ornementale</option>
                 </select>
 
-                <label for="trie">Trier Par</label>
-                <select name="trie" id="trie" class="border-1 border-gray-300 p-1 rounded-md bg-white mb-3">
+                <label for="trie" class="sm:col-span-2 lg:col-span-1">Trier Par</label>
+                <select name="trie" id="trie" class="sm:col-span-2 lg:col-span-1 order-1 border-1 border-gray-300 p-1 rounded-md bg-white mb-3">
                     <option value="Az">A-z</option>
                     <option value="zA">z-A</option>
                     <option value="prix01">prix croissant</option>
@@ -87,54 +84,180 @@
                 </select>
             </div>
 
-            <div class="carts grid grid-rows-1 gap-2">
+            <div class="carts grid grid-rows-1 gap-2 sm:grid-cols-2 lg:grid-cols-3 sm:mt-4 sm:text-3xl lg:text-2xl">
                 <div
-                    class="cart row-span-1 grid grid-cols-3 grid-rows-1 bg-white rounded-md border-1 border-gray-300 p-2">
-                    <img src="./images/icon.svg" alt="" class="p-1 col-span-1">
+                    class="cart row-span-1 grid grid-cols-3 sm:grid-cols-2 grid-rows-1 bg-white rounded-md border-1 border-gray-300 p-2">
+                    <img src="./images/icon.svg" alt="" class="p-1 col-span-1 sm:col-span-2 sm:w-[20vh] sm:m-auto">
 
                     <div class="col-span-2 gap-1">
                         <h1 class="font-[500]">Monstera Deliciosa</h1>
-                        <p class="text-base"><span>Plante d'intérieur</span> · <span>Mi-ombre</span></p>
+                        <p class="text-2xl"><span>Plante d'intérieur</span> · <span>Mi-ombre</span></p>
                         <p class="flex justify-between font-[500]"><span>24 unités</span> <span>12 DH</span></p>
-                        <div class="flex justify-between">
-                            <button class="border-2 rounded-md px-2 text-green-500 border-green-500">Modifier</button>
-                            <button class="border-2 rounded-md px-2 text-red-500 border-red-500">Supprimer</button>
+                        <div class="flex justify-between sm:justify-evenly sm:m-2">
+                            <button class="border-2 rounded-md px-2 text-green-500 border-green-500 sm:w-[40%]  lg:w-auto">Modifier</button>
+                            <button class="border-2 rounded-md px-2 text-red-500 border-red-500 sm:w-[40%] lg:w-auto">Supprimer</button>
                         </div>
                     </div>
                 </div>
                 <div
-                    class="cart row-span-1 grid grid-cols-3 grid-rows-1 bg-white rounded-md border-1 border-gray-300 p-2">
-                    <img src="./images/icon.svg" alt="" class="p-1 col-span-1">
+                    class="cart row-span-1 grid grid-cols-3 sm:grid-cols-2 grid-rows-1 bg-white rounded-md border-1 border-gray-300 p-2">
+                    <img src="./images/icon.svg" alt="" class="p-1 col-span-1 sm:col-span-2 sm:w-[20vh] sm:m-auto">
 
                     <div class="col-span-2 gap-1">
                         <h1 class="font-[500]">Monstera Deliciosa</h1>
-                        <p class="text-base"><span>Plante d'intérieur</span> · <span>Mi-ombre</span></p>
+                        <p class="text-2xl"><span>Plante d'intérieur</span> · <span>Mi-ombre</span></p>
                         <p class="flex justify-between font-[500]"><span>24 unités</span> <span>12 DH</span></p>
-                        <div class="flex justify-between">
-                            <button class="border-2 rounded-md px-2 text-green-500 border-green-500">Modifier</button>
-                            <button class="border-2 rounded-md px-2 text-red-500 border-red-500">Supprimer</button>
+                        <div class="flex justify-between sm:justify-evenly sm:m-2">
+                            <button class="border-2 rounded-md px-2 text-green-500 border-green-500 sm:w-[40%] lg:w-auto">Modifier</button>
+                            <button class="border-2 rounded-md px-2 text-red-500 border-red-500 sm:w-[40%] lg:w-auto">Supprimer</button>
                         </div>
                     </div>
                 </div>
                 <div
-                    class="cart row-span-1 grid grid-cols-3 grid-rows-1 bg-white rounded-md border-1 border-gray-300 p-2">
-                    <img src="./images/icon.svg" alt="" class="p-1 col-span-1">
+                    class="cart row-span-1 grid grid-cols-3 sm:grid-cols-2 grid-rows-1 bg-white rounded-md border-1 border-gray-300 p-2">
+                    <img src="./images/icon.svg" alt="" class="p-1 col-span-1 sm:col-span-2 sm:w-[20vh] sm:m-auto">
 
                     <div class="col-span-2 gap-1">
                         <h1 class="font-[500]">Monstera Deliciosa</h1>
-                        <p class="text-base"><span>Plante d'intérieur</span> · <span>Mi-ombre</span></p>
+                        <p class="text-2xl"><span>Plante d'intérieur</span> · <span>Mi-ombre</span></p>
                         <p class="flex justify-between font-[500]"><span>24 unités</span> <span>12 DH</span></p>
-                        <div class="flex justify-between">
-                            <button class="border-2 rounded-md px-2 text-green-500 border-green-500">Modifier</button>
-                            <button class="border-2 rounded-md px-2 text-red-500 border-red-500">Supprimer</button>
+                        <div class="flex justify-between sm:justify-evenly sm:m-2">
+                            <button class="border-2 rounded-md px-2 text-green-500 border-green-500 sm:w-[40%] lg:w-auto">Modifier</button>
+                            <button class="border-2 rounded-md px-2 text-red-500 border-red-500 sm:w-[40%] lg:w-auto">Supprimer</button>
+                        </div>
+                    </div>
+                </div>
+                <div
+                    class="cart row-span-1 grid grid-cols-3 sm:grid-cols-2 grid-rows-1 bg-white rounded-md border-1 border-gray-300 p-2">
+                    <img src="./images/icon.svg" alt="" class="p-1 col-span-1 sm:col-span-2 sm:w-[20vh] sm:m-auto">
+
+                    <div class="col-span-2 gap-1">
+                        <h1 class="font-[500]">Monstera Deliciosa</h1>
+                        <p class="text-2xl"><span>Plante d'intérieur</span> · <span>Mi-ombre</span></p>
+                        <p class="flex justify-between font-[500]"><span>24 unités</span> <span>12 DH</span></p>
+                        <div class="flex justify-between sm:justify-evenly sm:m-2">
+                            <button class="border-2 rounded-md px-2 text-green-500 border-green-500 sm:w-[40%] lg:w-auto">Modifier</button>
+                            <button class="border-2 rounded-md px-2 text-red-500 border-red-500 sm:w-[40%] lg:w-auto">Supprimer</button>
+                        </div>
+                    </div>
+                </div>
+                <div
+                    class="cart row-span-1 grid grid-cols-3 sm:grid-cols-2 grid-rows-1 bg-white rounded-md border-1 border-gray-300 p-2">
+                    <img src="./images/icon.svg" alt="" class="p-1 col-span-1 sm:col-span-2 sm:w-[20vh] sm:m-auto">
+
+                    <div class="col-span-2 gap-1">
+                        <h1 class="font-[500]">Monstera Deliciosa</h1>
+                        <p class="text-2xl"><span>Plante d'intérieur</span> · <span>Mi-ombre</span></p>
+                        <p class="flex justify-between font-[500]"><span>24 unités</span> <span>12 DH</span></p>
+                        <div class="flex justify-between sm:justify-evenly sm:m-2">
+                            <button class="border-2 rounded-md px-2 text-green-500 border-green-500 sm:w-[40%] lg:w-auto">Modifier</button>
+                            <button class="border-2 rounded-md px-2 text-red-500 border-red-500 sm:w-[40%] lg:w-auto">Supprimer</button>
+                        </div>
+                    </div>
+                </div>
+                <div
+                    class="cart row-span-1 grid grid-cols-3 sm:grid-cols-2 grid-rows-1 bg-white rounded-md border-1 border-gray-300 p-2">
+                    <img src="./images/icon.svg" alt="" class="p-1 col-span-1 sm:col-span-2 sm:w-[20vh] sm:m-auto">
+
+                    <div class="col-span-2 gap-1">
+                        <h1 class="font-[500]">Monstera Deliciosa</h1>
+                        <p class="text-2xl"><span>Plante d'intérieur</span> · <span>Mi-ombre</span></p>
+                        <p class="flex justify-between font-[500]"><span>24 unités</span> <span>12 DH</span></p>
+                        <div class="flex justify-between sm:justify-evenly sm:m-2">
+                            <button class="border-2 rounded-md px-2 text-green-500 border-green-500 sm:w-[40%] lg:w-auto">Modifier</button>
+                            <button class="border-2 rounded-md px-2 text-red-500 border-red-500 sm:w-[40%] lg:w-auto">Supprimer</button>
+                        </div>
+                    </div>
+                </div>
+                <div
+                    class="cart row-span-1 grid grid-cols-3 sm:grid-cols-2 grid-rows-1 bg-white rounded-md border-1 border-gray-300 p-2">
+                    <img src="./images/icon.svg" alt="" class="p-1 col-span-1 sm:col-span-2 sm:w-[20vh] sm:m-auto">
+
+                    <div class="col-span-2 gap-1">
+                        <h1 class="font-[500]">Monstera Deliciosa</h1>
+                        <p class="text-2xl"><span>Plante d'intérieur</span> · <span>Mi-ombre</span></p>
+                        <p class="flex justify-between font-[500]"><span>24 unités</span> <span>12 DH</span></p>
+                        <div class="flex justify-between sm:justify-evenly sm:m-2">
+                            <button class="border-2 rounded-md px-2 text-green-500 border-green-500 sm:w-[40%] lg:w-auto">Modifier</button>
+                            <button class="border-2 rounded-md px-2 text-red-500 border-red-500 sm:w-[40%] lg:w-auto">Supprimer</button>
+                        </div>
+                    </div>
+                </div>
+                <div
+                    class="cart row-span-1 grid grid-cols-3 sm:grid-cols-2 grid-rows-1 bg-white rounded-md border-1 border-gray-300 p-2">
+                    <img src="./images/icon.svg" alt="" class="p-1 col-span-1 sm:col-span-2 sm:w-[20vh] sm:m-auto">
+
+                    <div class="col-span-2 gap-1">
+                        <h1 class="font-[500]">Monstera Deliciosa</h1>
+                        <p class="text-2xl"><span>Plante d'intérieur</span> · <span>Mi-ombre</span></p>
+                        <p class="flex justify-between font-[500]"><span>24 unités</span> <span>12 DH</span></p>
+                        <div class="flex justify-between sm:justify-evenly sm:m-2">
+                            <button class="border-2 rounded-md px-2 text-green-500 border-green-500 sm:w-[40%] lg:w-auto">Modifier</button>
+                            <button class="border-2 rounded-md px-2 text-red-500 border-red-500 sm:w-[40%] lg:w-auto">Supprimer</button>
+                        </div>
+                    </div>
+                </div>
+                <div
+                    class="cart row-span-1 grid grid-cols-3 sm:grid-cols-2 grid-rows-1 bg-white rounded-md border-1 border-gray-300 p-2">
+                    <img src="./images/icon.svg" alt="" class="p-1 col-span-1 sm:col-span-2 sm:w-[20vh] sm:m-auto">
+
+                    <div class="col-span-2 gap-1">
+                        <h1 class="font-[500]">Monstera Deliciosa</h1>
+                        <p class="text-2xl"><span>Plante d'intérieur</span> · <span>Mi-ombre</span></p>
+                        <p class="flex justify-between font-[500]"><span>24 unités</span> <span>12 DH</span></p>
+                        <div class="flex justify-between sm:justify-evenly sm:m-2">
+                            <button class="border-2 rounded-md px-2 text-green-500 border-green-500 sm:w-[40%] lg:w-auto">Modifier</button>
+                            <button class="border-2 rounded-md px-2 text-red-500 border-red-500 sm:w-[40%] lg:w-auto">Supprimer</button>
+                        </div>
+                    </div>
+                </div>
+                <div
+                    class="cart row-span-1 grid grid-cols-3 sm:grid-cols-2 grid-rows-1 bg-white rounded-md border-1 border-gray-300 p-2">
+                    <img src="./images/icon.svg" alt="" class="p-1 col-span-1 sm:col-span-2 sm:w-[20vh] sm:m-auto">
+
+                    <div class="col-span-2 gap-1">
+                        <h1 class="font-[500]">Monstera Deliciosa</h1>
+                        <p class="text-2xl"><span>Plante d'intérieur</span> · <span>Mi-ombre</span></p>
+                        <p class="flex justify-between font-[500]"><span>24 unités</span> <span>12 DH</span></p>
+                        <div class="flex justify-between sm:justify-evenly sm:m-2">
+                            <button class="border-2 rounded-md px-2 text-green-500 border-green-500 sm:w-[40%] lg:w-auto">Modifier</button>
+                            <button class="border-2 rounded-md px-2 text-red-500 border-red-500 sm:w-[40%] lg:w-auto">Supprimer</button>
+                        </div>
+                    </div>
+                </div>
+                <div
+                    class="cart row-span-1 grid grid-cols-3 sm:grid-cols-2 grid-rows-1 bg-white rounded-md border-1 border-gray-300 p-2">
+                    <img src="./images/icon.svg" alt="" class="p-1 col-span-1 sm:col-span-2 sm:w-[20vh] sm:m-auto">
+
+                    <div class="col-span-2 gap-1">
+                        <h1 class="font-[500]">Monstera Deliciosa</h1>
+                        <p class="text-2xl"><span>Plante d'intérieur</span> · <span>Mi-ombre</span></p>
+                        <p class="flex justify-between font-[500]"><span>24 unités</span> <span>12 DH</span></p>
+                        <div class="flex justify-between sm:justify-evenly sm:m-2">
+                            <button class="border-2 rounded-md px-2 text-green-500 border-green-500 sm:w-[40%] lg:w-auto">Modifier</button>
+                            <button class="border-2 rounded-md px-2 text-red-500 border-red-500 sm:w-[40%] lg:w-auto">Supprimer</button>
+                        </div>
+                    </div>
+                </div>
+                <div
+                    class="cart row-span-1 grid grid-cols-3 sm:grid-cols-2 grid-rows-1 bg-white rounded-md border-1 border-gray-300 p-2">
+                    <img src="./images/icon.svg" alt="" class="p-1 col-span-1 sm:col-span-2 sm:w-[20vh] sm:m-auto">
+
+                    <div class="col-span-2 gap-1">
+                        <h1 class="font-[500]">Monstera Deliciosa</h1>
+                        <p class="text-2xl"><span>Plante d'intérieur</span> · <span>Mi-ombre</span></p>
+                        <p class="flex justify-between font-[500]"><span>24 unités</span> <span>12 DH</span></p>
+                        <div class="flex justify-between sm:justify-evenly sm:m-2">
+                            <button class="border-2 rounded-md px-2 text-green-500 border-green-500 sm:w-[40%] lg:w-auto">Modifier</button>
+                            <button class="border-2 rounded-md px-2 text-red-500 border-red-500 sm:w-[40%] lg:w-auto">Supprimer</button>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
-        <section class="">
+        <section class="sm:order-1 sm:col-span-3 lg:col-span-2 lg:row-span-1">
             <!-- form -->
-            <form action="" class="flex flex-col bg-white border-1 border-gray-300 rounded-md p-3 my-2">
+            <form action="" class="flex flex-col bg-white border-1 border-gray-300 rounded-md p-3 my-2  sm:gap-2">
                 <h1 class="font-[500]">Nouvelle plante</h1>
 
                 <label for="nom">Nom :</label>
