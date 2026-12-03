@@ -25,25 +25,31 @@
         </button>
     </header>
     <main class="lg:relative p-1 text-xl sm:px-6 sm:text-2xl sm:grid sm:grid-cols-6 lg:grid-rows-2 sm:gap-4 lg:text-base">
-        <section class="sm:order-1 lg:row-span-2 flex flex-col gap-2 sm:flex-row sm:flex-wrap sm:py-6 sm:justify-evenly sm:col-span-6 lg:order-0">
+        <section class="kpi sm:order-1 lg:row-span-2 flex flex-col gap-2 sm:flex-row sm:flex-wrap sm:py-6 sm:justify-evenly sm:col-span-6 lg:order-0">
             <!-- tabl bord -->
             <h1 id="bord" class="text-3xl font-[700] sm:w-full sm:text-5xl">Tableau de bord</h1>
             <p class="text-sm sm:w-full sm:text-3xl">Inventaire de la pépinière en temps réel</p>
 
-            <div class="flex justify-between bg-white rounded-md border-1 border-gray-300 p-2 sm:flex-col sm:px-6 sm:rounded-2xl lg:w-[30%]">
+            <div class="ref flex justify-between bg-white rounded-md border-1 border-gray-300 p-2 sm:flex-col sm:px-6 sm:rounded-2xl lg:w-[22%]">
                 <h2>Références en stock</h2>
                 <p class="text-3xl font-[700]">6</p>
             </div>
 
-            <div class="flex justify-between bg-white rounded-md border-1 border-gray-300 p-2 sm:flex-col sm:px-6 sm:rounded-2xl lg:w-[30%]">
+            <div class="quant flex justify-between bg-white rounded-md border-1 border-gray-300 p-2 sm:flex-col sm:px-6 sm:rounded-2xl lg:w-[22%]">
                 <h2>Quantité totale d'unités</h2>
                 <p class="text-3xl font-[700]">65</p>
             </div>
 
-            <div class="flex justify-between bg-white rounded-md border-1 border-gray-300 p-2 sm:flex-col sm:px-6 sm:rounded-2xl lg:w-[30%]">
+            <div class="invent flex justify-between bg-white rounded-md border-1 border-gray-300 p-2 sm:flex-col sm:px-6 sm:rounded-2xl lg:w-[22%]">
                 <h2>Valeur de l'inventaire</h2>
                 <p class="text-3xl font-[700]">5355 DH</p>
             </div>
+            
+            <div class="critic flex justify-between bg-white rounded-md border-1 border-red-300 p-2 sm:flex-col sm:px-6 sm:rounded-2xl lg:w-[22%]">
+                <h2>Critical plants</h2>
+                <p class="text-3xl font-[700] text-red-500">5</p>
+            </div>
+
         </section>
         <section class="sm:order-1 box-border lg:col-span-2 lg:row-span-1 sm:col-span-3 sm:text-3xl  sm:h-max bg-white p-3 my-2 rounded-md border-1 border-gray-300 flex flex-col gap-1 ">
             <!-- meteo -->
@@ -84,7 +90,7 @@
                 </select>
             </div>
 
-            <div class="h-[100vh] overflow-scroll carts grid grid-rows-1 gap-3 sm:grid-cols-2 lg:grid-cols-3 sm:mt-4 sm:text-3xl lg:text-2xl bg-gray-200">
+            <div class="h-[150vh] overflow-scroll carts grid  gap-3 sm:grid-cols-2 lg:grid-cols-3 sm:mt-4 sm:text-3xl lg:text-2xl bg-gray-200">
                 
             </div>
         </section>

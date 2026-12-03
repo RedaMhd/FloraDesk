@@ -24,9 +24,13 @@ export async function affichePlants() {
     const carts = document.querySelector('.carts');
     // console.log(plants[98]);
     carts.replaceChildren('');
+
+
     plants.forEach(ele => {
         carts.append(creatCartPlant(ele))
     });
+
+    addKpiElement(plants);
 
     carts.addEventListener('click', (e)=>{
         if(e.target.textContent === 'Modifier' || e.target.textContent === 'Supprimer'){
@@ -46,9 +50,9 @@ function creatCartPlant(element) {
 
     cart.innerHTML = `
         <div
-            class="cart row-span-1 grid grid-cols-3 sm:grid-cols-2 grid-rows-1 bg-white rounded-md border-1 border-gray-300 p-2 lg:p-1 h-full">
+            class="relative cart row-span-1 grid grid-cols-3 sm:grid-cols-2 grid-rows-1 bg-white rounded-md border-1 border-gray-300 p-2 lg:p-1 h-full">
             <img src="${element.image}" alt="" class="p-1 col-span-1 sm:col-span-2 sm:w-[20vh] sm:m-auto">
-
+            <p class="absolute bg-red-200 border-1 border-red-600 text-[16px] text-red-500 rounded-2xl right-[1%] p-1 top-[6px] ${element.quantity > 5 ?'hidden':''}">stock critique</p>
             <div class="col-span-2 gap-1">
                 <h1 class="font-[500]">${element.name}</h1>
                 <p class="text-2xl"><span>${element.category}</span> · <span>${element.exposition}</span></p>
@@ -63,3 +67,23 @@ function creatCartPlant(element) {
     return cart;
 
 }
+
+function addKpiElement(plants){
+    let section = document.querySelector('.kpi> p ');
+    const refElement = section.querySelector('.ref> p ');
+    const quantElement = section.querySelector('.quant> p ');
+    const inventElement = section.querySelector('.invent> p ');
+    const criticElement = section.querySelector('.critic> p ');
+
+    let ref = plants.length;
+    let quant = plants.reduce((cont, el)=>{return cont + el.quantity},0);
+    let invent = plants.reduce((cont, el)=>{return cont + el.price},0);
+    let critic = plants.reduce((cont, el)=>{return el.quantity <= 5 ? cont +=1: cont},0);
+    
+    refElement.textContent = ref;
+    quantElement.textContent = quant;
+    inventElement.textContent = invent + ' DH';
+    criticElement.textContent = critic;
+}
+    
+    
