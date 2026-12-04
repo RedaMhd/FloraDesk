@@ -136,3 +136,47 @@ function validateForm(form, idp) {
 
 
 }
+
+export function generateFormat(data){
+    const newData = [
+        {
+            'temp': data.main.temp,
+            'wind': data.wind.speed,
+            'rain': (data.weather[0].main === 'Rain' || data.weather[0].main === 'Drizzle')? data.rain["1h"] : 0,
+            'status': data.weather[0].main,
+            'description': data.weather[0].description
+        },
+        {
+            'infos' : ""
+        }
+    ];
+
+    switch (data.weather[0].main){
+        case 'Rain':
+            newData[1].infos = "Pluie : profitez de l'eau naturelle et évitez d'arroser les plantes.";
+            break ;
+        
+        case 'Drizzle':
+            newData[1].infos = "Bruine : un léger apport d'eau est possible, vérifiez l'humidité du sol avant d'arroser.";
+            break ;
+
+        case 'Clouds':
+            newData[1].infos = "Ciel nuageux : surveillez l'humidité du sol et arrosez uniquement si nécessaire.";
+            break ;
+        
+        case 'Clear':
+            newData[1].infos = "Temps ensoleillé : pensez à arroser les plantes en extérieur si le sol est sec.";
+            break ;
+        
+        case 'Snow':
+            newData[1].infos = "Neige : protégez les plantes sensibles au froid et évitez l'arrosage si le sol est gelé.";
+            break ;
+
+        default :
+            newData[1].infos = ' -- '
+    }
+        //   (Rain, Drizzle, Clouds, Clear, Snow)  
+    // console.log(newData)
+
+    return newData;
+}

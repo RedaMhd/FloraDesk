@@ -51,16 +51,16 @@
             </div>
 
         </section>
-        <section class="sm:order-1 box-border lg:col-span-2 lg:row-span-1 sm:col-span-3 sm:text-3xl  sm:h-max bg-white p-3 my-2 rounded-md border-1 border-gray-300 flex flex-col gap-1 ">
+        <section class="weather sm:order-1 box-border lg:col-span-2 lg:row-span-1 sm:col-span-3 sm:text-3xl  sm:h-max bg-white p-3 my-2 rounded-md border-1 border-gray-300 flex flex-col gap-1 ">
             <!-- meteo -->
             <h1 class="font-[500]">Météo de la ferme</h1>
             <label for="ville">Ville</label>
             <input name="ville" id="ville" placeholder="Agadir" class="border-1 border-gray-300 p-1 rounded-md">
+            <p class="charg animate-bounce text-base hidden ">chargement ...</p>
 
-            <p class="font-[500] text-6xl">24 °C</p>
-            <p class="text-base sm:text-2xl">Vent 14 km/h · Précipitations 0 mm</p>
-            <p class="bg-green-100 border-1 sm:text-2xl border-gray-300 p-2 rounded-md text-lg">Temps sec : pensez à arroser les
-                plantes en extérieur.</p>
+            <p class="temp font-[500] text-6xl">-- °C</p>
+            <p class="wind text-base sm:text-2xl">Vent -- km/h · Précipitations -- mm</p>
+            <p class="infos bg-green-100 border-1 sm:text-2xl border-gray-300 p-2 rounded-md text-lg">Temps sec : -- --- ---- -- --.</p>
         </section>
         <section class="sm:order-2 sm:col-span-6 lg:col-span-4 sm:text-3xl lg:order-0 row-span-2">
             <!-- inventair -->
