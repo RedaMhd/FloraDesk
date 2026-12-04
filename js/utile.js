@@ -180,3 +180,17 @@ export function generateFormat(data){
 
     return newData;
 }
+
+export function rechercheName(){
+    const inputElm = document.querySelector('#recherche');
+
+    inputElm.addEventListener('input', (e)=>{
+        const text = e.target.value.trim();
+        const plantes = JSON.parse(localStorage.getItem('plants'));
+        
+        const fletredPlans = plantes.filter(e=> {return (e.name.includes(text) || e.scientificName.includes(text)) });
+        // console.log(fletredPlans)
+        affichePlants(fletredPlans);
+
+    })
+}

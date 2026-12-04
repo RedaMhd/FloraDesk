@@ -22,8 +22,7 @@ export async function getWeatherBycity(ville){
         
     } catch (error) {
         console.log(error.message)
-        console.log(typeof(error))
-        console.log(error.keys())
-        return [{'status' : error , 'massage' : (error.message === 404)? 'ville not found !!!': 'ErRor ..'}];
+        
+        return [{'status' : error.message , 'message' : ((Number(error.message) === 404)? 'ville not found !!!': 'ErRor ..')}];
     }
 }
