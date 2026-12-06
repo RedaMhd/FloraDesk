@@ -17,7 +17,7 @@ export function sandFormValid(idp) {
                     // return true;
                 }
                 form.reset();
-                alert('Produit ajouter avec successe .');
+                alert('Produit ajouté avec succès .');
                 // form.reset();
             }
         }
@@ -36,7 +36,7 @@ export function sandFormValid(idp) {
             if (plant) {
                 savePlant(plant);
                 form.reset();
-                alert('Produit Modifier avec successe .')
+                alert('Produit Modifié avec succès .')
                 
             }
         }
