@@ -185,12 +185,21 @@ export function rechercheName(){
     const inputElm = document.querySelector('#recherche');
 
     inputElm.addEventListener('input', (e)=>{
-        const text = e.target.value.trim();
+        const text = e.target.value.trim().toLowerCase();
+        // console.log(text)
         const plantes = JSON.parse(localStorage.getItem('plants'));
         
-        const fletredPlans = plantes.filter(e=> {return (e.name.includes(text) || e.scientificName.includes(text)) });
+        const fletredPlans = plantes.filter(e=> {
+            const name = e.name.toLowerCase();
+            // console.log(name)
+            const sname = e.scientificName.toLowerCase();
+            
+            return (name.includes(text) || sname.includes(text)) 
+        
+        });
         // console.log(fletredPlans)
         affichePlants(fletredPlans);
 
     })
 }
+

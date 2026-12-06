@@ -14,14 +14,14 @@ export async function getWeatherBycity(ville){
             return res.json();
         })
         .then((data )=>{
-            console.log(data);
+            // console.log(data);
             const newData = generateFormat(data)
             // console.log(newData)
             return newData;
         })
         
     } catch (error) {
-        console.log(error.message)
+        // console.log(error.message)
         
         return [{'status' : error.message , 'message' : ((Number(error.message) === 404)? 'ville not found !!!': 'ErRor ..')}];
     }
