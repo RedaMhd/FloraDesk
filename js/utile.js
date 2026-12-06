@@ -16,6 +16,8 @@ export function sandFormValid(idp) {
                     affichePlants()
                     // return true;
                 }
+                form.reset();
+                alert('Produit ajouter avec successe .');
                 // form.reset();
             }
         }
@@ -28,12 +30,14 @@ export function sandFormValid(idp) {
                 // form.querySelector('button').textContent = 'Enregistrer';
                 return ;
             }
-            console.log('E 2');
+            // console.log('E 2');
             const plant = validateForm(e.currentTarget, idp);
-            console.log(plant)
+            // console.log(plant)
             if (plant) {
-                savePlant(plant)
-
+                savePlant(plant);
+                form.reset();
+                alert('Produit Modifier avec successe .')
+                
             }
         }
 
